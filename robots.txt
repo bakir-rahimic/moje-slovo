@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bakir-rahimic.github.io/moje-slovo/sitemap.xml

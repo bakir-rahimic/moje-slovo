@@ -1,0 +1,56 @@
+/* nit napretka */
+#nit{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--zlatna);transform:scaleX(0);transform-origin:left}
+
+/* slova na naslovnoj */
+.hero{position:relative;isolation:isolate}
+#slova-hero{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.leti{position:fixed;left:0;top:0;z-index:50;pointer-events:none;font:700 24px/1 var(--serif);color:var(--zlatna);text-shadow:0 0 14px rgba(201,165,92,.9);will-change:transform}
+
+/* priča */
+.prica{height:420vh;background:var(--crna);color:var(--krem)}
+.prica-ekran{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(45% 55% at 72% 52%,rgba(201,165,92,.16),transparent 70%)}
+#slova-prica{position:absolute;inset:0;width:100%;height:100%}
+.prica-tekst{position:relative;height:100%;pointer-events:none}
+.prica h2{position:absolute;top:112px;left:0;max-width:11ch;font-size:clamp(30px,3.4vw,44px);color:var(--zlatna);font-style:italic;font-weight:500}
+.prica-korak{position:absolute;left:0;top:50%;width:min(440px,100%);opacity:0;visibility:hidden;transform:translateY(22px);transition:opacity .35s,transform .35s,visibility .35s}
+.prica-korak.on{opacity:1;visibility:visible;transform:none}
+.prica-korak h3{font-size:clamp(34px,4.4vw,60px);margin-bottom:14px;font-weight:600}
+.prica-korak .btn{margin-top:22px;pointer-events:auto}
+.prica-traka{position:absolute;left:0;bottom:40px;display:flex;gap:8px;width:min(440px,100%)}
+.prica-traka i{flex:1;height:3px;background:linear-gradient(90deg,var(--zlatna) calc(var(--p,0)*100%),rgba(245,241,232,.18) 0)}
+
+/* pečat */
+.pecat{position:absolute;right:7%;bottom:7%;padding:12px 24px;border:5px double var(--zlatna-tamna);border-radius:10px;color:var(--zlatna-tamna);font:700 clamp(34px,5vw,56px)/1 var(--serif);text-transform:uppercase;letter-spacing:.08em;text-align:center;transform:rotate(-12deg);background:rgba(245,241,232,.9);animation:udar .45s cubic-bezier(.6,0,.9,.6) both}
+.pecat small{display:block;font:700 13px/1.6 var(--sans);letter-spacing:.2em}
+@keyframes udar{from{transform:rotate(8deg) scale(3.2);opacity:0}}
+
+/* odbrana */
+.odbrana{padding:var(--pad) 0;color:var(--krem);background:radial-gradient(420px circle at var(--lx,72%) var(--ly,45%),rgba(201,165,92,.30),transparent 70%),var(--crna)}
+.odbrana-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:60px;align-items:center}
+.odbrana .head>p{opacity:.82}
+.odbrana .actions{margin-top:30px}
+.scena{perspective:1200px}
+.karta{position:relative;min-height:430px;display:flex;flex-direction:column;align-items:flex-start;background:var(--krem);color:var(--crna);padding:clamp(26px,4vw,46px);border-radius:6px;box-shadow:12px 12px 0 -3px #8f7640,0 40px 70px rgba(0,0,0,.6)}
+.karta .br{font-weight:700;font-size:14px;color:var(--zlatna-tamna)}
+#pitanje{font:600 clamp(30px,3.6vw,46px)/1.15 var(--serif);margin:16px 0 18px;text-wrap:balance}
+#savjet{border-left:3px solid var(--zlatna);padding-left:16px;margin-bottom:18px}
+.karta-dno{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:auto;width:100%}
+#sat{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(closest-side,var(--krem) 78%,transparent 80%),conic-gradient(var(--zlatna) calc(var(--p,1)*1turn),#ddd5c1 0)}
+#sat b{font:700 28px var(--serif)}
+#sat.gotovo{background:var(--zlatna);animation:zvono .5s ease 3}
+@keyframes zvono{50%{transform:scale(1.14)}}
+.karta .line:hover{background:var(--crna);color:var(--krem);border-color:var(--crna)}
+.karta [hidden]{display:none}
+
+@media (max-width:899px){
+  .odbrana-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .prica h2{top:86px;font-size:24px;max-width:none}
+  .prica-korak{top:auto;bottom:84px}
+  .prica-korak h3{font-size:32px}
+  .prica-korak p{font-size:16px}
+  .prica-korak .btn{margin-top:12px;min-height:46px}
+  .prica-traka{bottom:60px}
+  .prica-korak{bottom:88px}
+  .karta{min-height:400px}
+}
+@media (max-height:620px) and (min-width:900px){ .prica h2{display:none} }

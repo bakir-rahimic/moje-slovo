@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moje slovo | Profesionalna akademska podrška</title>
+<meta name="description" content="Stručna podrška pri izradi seminarskih, maturskih, diplomskih i magistarskih radova: istraživanje, metodologija, statistika, korekcije i priprema za odbranu. Zatražite besplatnu ponudu.">
+<link rel="canonical" href="https://bakir-rahimic.github.io/moje-slovo/">
+<meta property="og:title" content="Moje slovo | Od prve ideje do posljednje stranice">
+<meta property="og:description" content="Stručna podrška pri izradi seminarskih, maturskih, diplomskih i magistarskih radova: istraživanje, metodologija, statistika, korekcije i priprema za odbranu. Zatražite besplatnu ponudu.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bs_BA">
+<meta property="og:url" content="https://bakir-rahimic.github.io/moje-slovo/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#101010">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101010'/%3E%3Cpath d='M5 9c4-2 8-1 11 2 3-3 7-4 11-2v14c-4-2-8-1-11 2-3-3-7-4-11-2zM16 11v14' fill='none' stroke='%23C9A55C' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="wow.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="knjiga" viewBox="0 0 48 32"><path d="M3 5c8-4 15-2 21 3 6-5 13-7 21-3v21c-8-3-15-1-21 4-6-5-13-7-21-4zM24 8v22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="top" id="top">
+  <a class="logo" href="#top" aria-label="Moje slovo, početak">
+    <svg><use href="#knjiga"/></svg>
+    <span>Moje slovo<small>Akademska podrška</small></span>
+  </a>
+  <nav id="meni" aria-label="Glavni meni">
+    <a href="#usluge">Usluge</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#o-nama">O nama</a>
+    <a href="studentski-kutak.html">Studentski kutak</a>
+    <a href="#upit">Kontakt</a>
+  </nav>
+  <a class="btn gold top-cta" href="#upit">Zatražite ponudu</a>
+  <button class="burger" aria-label="Otvori meni" aria-expanded="false" aria-controls="meni"><i></i><i></i></button>
+  <div id="nit" aria-hidden="true"></div>
+</header>
+<main id="sadrzaj">
+
+<!-- 02 GLAVNI EKRAN -->
+<section class="hero">
+  <canvas id="slova-hero" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Trebate stručnu pomoć pri izradi akademskog rada?</h1>
+      <p class="lead">Od prve ideje do posljednje stranice.</p>
+      <p>Seminarski, maturski, diplomski i magistarski radovi. Stručna podrška pri istraživanju, metodologiji, statističkoj obradi, korekcijama i pripremi za odbranu.</p>
+      <div class="actions">
+        <a class="btn gold" href="#upit" id="hero-ponuda">Zatražite besplatnu ponudu</a>
+        <a class="btn line" data-wa href="https://wa.me/38763691616?text=Pozdrav%2C%20zanima%20me%20ponuda%20za%20akademski%20rad." target="_blank" rel="noopener">Pišite nam na WhatsApp</a>
+      </div>
+      <div class="press">
+        <label for="tema-hero">Upišite svoju temu i pogledajte je na koricama</label>
+        <input id="tema-hero" type="text" maxlength="90" autocomplete="off" placeholder="npr. Društvene mreže i učenje">
+        <div class="chips" role="radiogroup" aria-label="Vrsta rada">
+          <button type="button" role="radio" aria-checked="false" data-vrsta="Seminarski rad" data-usluga="Seminarski radovi">Seminarski</button>
+          <button type="button" role="radio" aria-checked="false" data-vrsta="Maturski rad" data-usluga="Maturski radovi">Maturski</button>
+          <button type="button" role="radio" aria-checked="true" data-vrsta="Diplomski rad" data-usluga="Diplomski i završni radovi">Diplomski</button>
+          <button type="button" role="radio" aria-checked="false" data-vrsta="Magistarski rad" data-usluga="Magistarski i master radovi">Magistarski</button>
+        </div>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="book" id="book">
+        <div class="b-back"></div>
+        <div class="b-edge"></div>
+        <div class="b-page">
+          <h2>Sadržaj</h2>
+          <ol>
+            <li><span>Uvod</span><i></i><b>1</b></li>
+            <li><span>Teorijski okvir</span><i></i><b>5</b></li>
+            <li><span>Metodologija</span><i></i><b>18</b></li>
+            <li><span>Rezultati i diskusija</span><i></i><b>24</b></li>
+            <li><span>Zaključak</span><i></i><b>38</b></li>
+            <li><span>Literatura</span><i></i><b>41</b></li>
+          </ol>
+          <p>Ogledna struktura. Vaša se pravi prema uputama fakulteta.</p>
+        </div>
+        <button class="b-cover" type="button" id="cover" aria-pressed="false" aria-label="Otvorite korice">
+          <span class="b-front">
+            <span class="foil c-uni">Moje slovo</span>
+            <span class="foil c-kind" id="c-kind">Diplomski rad</span>
+            <span class="c-rule"></span>
+            <span class="foil c-title" id="c-title">Tema vašeg rada</span>
+            <span class="foil c-year" id="c-year"></span>
+          </span>
+          <span class="b-inside"><svg><use href="#knjiga"/></svg></span>
+        </button>
+        <div class="b-ribbon"></div>
+      </div>
+      <p class="stage-hint" id="stage-hint">Dodirnite korice da otvorite rad</p>
+    </div>
+  </div>
+  <p class="wrap linija">Stručnost · Preciznost · Diskretnost</p>
+</section>
+
+<!-- 03 PREGLED USLUGA -->
+<section class="usluge" id="usluge">
+  <div class="wrap">
+    <header class="head">
+      <h2>Usluge za svaku fazu rada</h2>
+      <p>Odaberite uslugu i pogledajte šta uključuje, šta trebate poslati i kako nastaje ponuda.</p>
+    </header>
+    <ul class="mreza">
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>
+        <h3>Seminarski radovi</h3>
+        <p>Struktura, obrada teme, literatura i citiranje.</p>
+        <a class="vise" href="usluge/seminarski-radovi/">Saznajte više<span class="sr"> o usluzi Seminarski radovi</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg>
+        <h3>Maturski radovi</h3>
+        <p>Podrška pri stručnim i teorijskim radovima prema školskim uputama.</p>
+        <a class="vise" href="usluge/maturski-radovi/">Saznajte više<span class="sr"> o usluzi Maturski radovi</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg>
+        <h3>Diplomski i završni radovi</h3>
+        <p>Akademska, metodološka i tehnička podrška.</p>
+        <a class="vise" href="usluge/diplomski-i-zavrsni-radovi/">Saznajte više<span class="sr"> o usluzi Diplomski i završni radovi</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16.5 6l3.7-1 3 14-3.7 1z"/></svg>
+        <h3>Magistarski i master radovi</h3>
+        <p>Metodologija, pregled literature i istraživačka podrška.</p>
+        <a class="vise" href="usluge/magistarski-i-master-radovi/">Saznajte više<span class="sr"> o usluzi Magistarski i master radovi</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v3H8z"/><path d="M6 5H5v16h14V5h-1"/><path d="M9 14l2 2 4-4"/></svg>
+        <h3>Prijava teme i plan istraživanja</h3>
+        <p>Ciljevi, istraživačka pitanja i metodologija.</p>
+        <a class="vise" href="usluge/prijava-teme-i-plan-istrazivanja/">Saznajte više<span class="sr"> o usluzi Prijava teme i plan istraživanja</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M7 20v-7M12 20V6M17 20v-10"/></svg>
+        <h3>SPSS i statistička obrada</h3>
+        <p>Ankete, testiranje hipoteza i interpretacija stvarnih rezultata.</p>
+        <a class="vise" href="usluge/spss-i-statisticka-obrada/">Saznajte više<span class="sr"> o usluzi SPSS i statistička obrada</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10l2.5 2.5L15 8"/></svg>
+        <h3>Korekcije prema komentarima mentora</h3>
+        <p>Sadržajne, metodološke i tehničke izmjene.</p>
+        <a class="vise" href="usluge/korekcije-prema-komentarima-mentora/">Saznajte više<span class="sr"> o usluzi Korekcije prema komentarima mentora</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM12 16v4M8 20h8"/><path d="M7 12l3-3 3 2 4-4"/></svg>
+        <h3>Premium prezentacije</h3>
+        <p>Profesionalne PowerPoint prezentacije i priprema za odbranu.</p>
+        <a class="vise" href="usluge/premium-prezentacije/">Saznajte više<span class="sr"> o usluzi Premium prezentacije</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18l4-12 4 12M5.5 14h5"/><path d="M14 8h6M14 12h6M14 16h4"/></svg>
+        <h3>Lektura i redaktura</h3>
+        <p>Jezičko uređivanje, povezivanje argumentacije i prirodan akademski stil.</p>
+        <a class="vise" href="usluge/lektura-i-redaktura/">Saznajte više<span class="sr"> o usluzi Lektura i redaktura</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/><path d="M9 8h6"/></svg>
+        <h3>Literatura i citiranje</h3>
+        <p>APA 7, Harvard, Vancouver i fusnote; provjera i usklađivanje izvora.</p>
+        <a class="vise" href="usluge/literatura-i-citiranje/">Saznajte više<span class="sr"> o usluzi Literatura i citiranje</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
+        <h3>Metodološko savjetovanje</h3>
+        <p>Istraživački dizajn, uzorak, instrumenti i logika rada.</p>
+        <a class="vise" href="usluge/metodolosko-savjetovanje/">Saznajte više<span class="sr"> o usluzi Metodološko savjetovanje</span></a>
+      </li>
+      <li>
+        <svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3M9 21h6"/></svg>
+        <h3>Priprema za odbranu</h3>
+        <p>Izlaganje, očekivana pitanja komisije i samopouzdan nastup.</p>
+        <a class="vise" href="usluge/priprema-za-odbranu/">Saznajte više<span class="sr"> o usluzi Priprema za odbranu</span></a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 04 PREPOZNAJETE LI SE -->
+<section class="desk" id="primjeri">
+  <div class="wrap">
+    <header class="head">
+      <h2>Prepoznajete li se?</h2>
+      <p>Na pravom ste mjestu. Pošaljite nam temu, upute fakulteta ili postojeću verziju rada. Zajedno ćemo utvrditi šta je potrebno uraditi. Odaberite svoju situaciju i povucite zlatnu liniju preko stranice.</p>
+    </header>
+    <div class="desk-grid">
+      <div class="notes" role="tablist" aria-label="Situacije">
+        <button role="tab" aria-selected="true" data-s="pocetak">Imate temu, ali ne znate odakle početi?</button>
+        <button role="tab" aria-selected="false" data-s="rok">Rok za predaju se približava?</button>
+        <button role="tab" aria-selected="false" data-s="korekcije">Mentor vam je vratio rad na korekciju?</button>
+        <button role="tab" aria-selected="false" data-s="literatura">Teško pronalazite literaturu?</button>
+        <button role="tab" aria-selected="false" data-s="statistika">Imate podatke koje ne znate obraditi?</button>
+      </div>
+      <div>
+        <div class="compare" id="compare" style="--cut:42%">
+          <div class="sheet after" id="after"></div>
+          <div class="sheet before" id="before" aria-hidden="true"></div>
+          <div class="cut" aria-hidden="true"><span></span></div>
+          <input type="range" min="0" max="100" value="42" id="cut" aria-label="Pomjerite liniju između stanja prije i poslije">
+        </div>
+        <div class="desk-foot">
+          <p id="desk-text"></p>
+          <a class="btn gold" href="#upit" id="desk-cta">Zatražite ponudu</a>
+        </div>
+        <p class="fine">Primjeri su izrađeni za prikaz i ne sadrže radove ni podatke stvarnih studenata.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+  <div class="wrap">
+    <header class="head">
+      <h2>Kako izgleda kvalitetan rad</h2>
+      <p>Četiri vrste primjera. Svi su izrađeni za prikaz, bez podataka stvarnih klijenata.</p>
+    </header>
+    <div class="pf-grid">
+      <article class="pf" data-pf="radovi"><div class="pf-tile"></div><div class="pf-info"><h3>Akademski radovi</h3><p>Primjeri strukture i oblikovanja</p></div><div class="pf-ctl" role="tablist" aria-label="Stranice rada"></div></article>
+      <article class="pf" data-pf="prezentacije"><div class="pf-tile"></div><div class="pf-info"><h3>Prezentacije za odbranu</h3><p>Pregledan vizualni dizajn</p></div><div class="pf-ctl" role="tablist" aria-label="Slajdovi"></div></article>
+      <article class="pf" data-pf="statistika"><div class="pf-tile"></div><div class="pf-info"><h3>Statističke analize</h3><p>Tabele, grafikoni i tumačenje</p></div><div class="pf-ctl" role="tablist" aria-label="Prikaz podataka"></div></article>
+      <article class="pf" data-pf="redaktura"><div class="pf-tile"></div><div class="pf-info"><h3>Redaktura i korekcije</h3><p>Primjer prije i poslije. Povucite liniju.</p></div></article>
+    </div>
+    <p class="fine">Ogledni primjeri sa izmišljenim podacima, jasno označeni kao demonstracija.</p>
+  </div>
+</section>
+
+<!-- 06 KAKO FUNKCIONIŠE SARADNJA -->
+<section class="prica" id="saradnja">
+  <div class="prica-ekran">
+    <canvas id="slova-prica" aria-hidden="true"></canvas>
+    <div class="wrap prica-tekst">
+      <h2>Kako funkcioniše saradnja?</h2>
+      <div class="prica-korak on">
+        <h3>Pošaljite temu i upute fakulteta.</h3>
+        <p>Dostavite naziv teme, zahtjeve fakulteta, željeni obim i rok.</p>
+      </div>
+      <div class="prica-korak">
+        <h3>Dobijate individualnu ponudu.</h3>
+        <p>S dogovorenim obimom, cijenom i rokom.</p>
+      </div>
+      <div class="prica-korak">
+        <h3>Slijedi stručna obrada i podrška.</h3>
+        <p>U skladu s dogovorenom uslugom.</p>
+      </div>
+      <div class="prica-korak">
+        <h3>Završna provjera i korekcije.</h3>
+        <p>Dogovorene korekcije i priprema za naredne korake.</p>
+        <a class="btn gold" href="#upit">Zatražite besplatnu ponudu</a>
+      </div>
+      <div class="prica-traka" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 ZAŠTO MOJE SLOVO -->
+<section class="zasto" id="zasto">
+  <div class="wrap zasto-grid">
+    <header class="head">
+      <h2>Zašto Moje slovo?</h2>
+      <p class="big">Svaka tema ima svoje zahtjeve, a svaki mentor svoje primjedbe. Zato ne radimo po šablonu.</p>
+    </header>
+    <ul class="why">
+      <li><strong>Individualni pristup</strong>Svaki upit pregledamo pojedinačno, prema temi i pravilniku fakulteta.</li>
+      <li><strong>Provjerljivi izvori</strong>Literatura koja postoji, tačno citirana u traženom stilu.</li>
+      <li><strong>Akademski standardi</strong>Poznavanje različitih disciplina, stilova citiranja i zahtjeva mentora.</li>
+      <li><strong>Jezička i metodološka podrška</strong>Povezana argumentacija, jasan stil i utemeljena metodologija.</li>
+      <li><strong>Diskretnost</strong>Povjerljiva obrada materijala prema objavljenim pravilima privatnosti.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 08 ISKUSTVA KLIJENATA: sakriveno dok nema stvarnih, odobrenih poruka (vidi home.js, REVIEWS) -->
+<section class="iskustva" id="iskustva" hidden>
+  <div class="wrap">
+    <header class="head"><h2>Povjerenje koje gradimo svakom saradnjom.</h2></header>
+    <ul class="recenzije" id="recenzije"></ul>
+  </div>
+</section>
+
+<!-- 09 O NAMA -->
+<section class="onama" id="o-nama">
+  <div class="wrap onama-grid">
+    <header class="head">
+      <h2>Studio za akademsku podršku</h2>
+    </header>
+    <div class="onama-tekst">
+      <p>Moje slovo pomaže studentima i učenicima da svoju temu pretvore u uredan, metodološki utemeljen rad: od prve ideje i strukture do literature, statistike, jezika i pripreme za odbranu.</p>
+      <p>Svaki fakultet, mentor i tema imaju svoje zahtjeve, pa svaki upit pregledamo pojedinačno i tek onda dogovaramo obim, cijenu i rok.</p>
+      <p>Ne obećavamo ocjene. Savjetujemo, istražujemo, uređujemo i učimo uz vas, a autorstvo i predaja rada ostaju vaša odgovornost.</p>
+      <p class="potpis-o">Premium akademski studio</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 STUDENTSKI KUTAK -->
+<section class="kutak" id="kutak">
+  <div class="wrap kutak-grid">
+    <header class="head">
+      <h2>Studentski kutak</h2>
+      <p>Besplatni alati za sve koji pišu rad, bez prijave i bez obaveze. Uskoro i akademski blog sa savjetima o strukturi, citiranju i odbrani.</p>
+      <div class="actions"><a class="btn gold" href="studentski-kutak.html">Otvorite besplatne alate</a></div>
+    </header>
+    <ul class="alati">
+      <li><a href="studentski-kutak.html#igra"><strong>Pronađite pet grešaka</strong><span>Budite mentor na pet minuta.</span></a></li>
+      <li><a href="studentski-kutak.html#rok"><strong>Kalkulator rokova</strong><span>Raspored rada do dana predaje.</span></a></li>
+      <li><a href="studentski-kutak.html#citiranje"><strong>Generator referenci</strong><span>APA 7, Harvard, Vancouver, fusnota.</span></a></li>
+      <li><a href="studentski-kutak.html#odbrana"><strong>Probna odbrana</strong><span>Pitanja komisije i sat od 60 sekundi.</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 11 ČESTA PITANJA -->
+<section class="pitanja" id="pitanja">
+  <div class="wrap pitanja-grid">
+    <header class="head"><h2>Česta pitanja</h2></header>
+    <div>
+      <details name="faq"><summary>Koliko koštaju usluge?</summary><p>Cijena zavisi od obima, zahtjevnosti, roka i vrste podrške. Nakon pregleda materijala dostavljamo ponudu.</p></details>
+      <details name="faq"><summary>Koji je rok?</summary><p>Rok se definiše individualno, nakon pregleda zahtjeva.</p></details>
+      <details name="faq"><summary>Šta trebam poslati?</summary><p>Temu, upute fakulteta, rok i postojeće materijale ako ih imate. Dokumente možete priložiti u upitu ili poslati u poruci.</p></details>
+      <details name="faq"><summary>Jesu li korekcije uključene?</summary><p>Obim i uslovi korekcija utvrđuju se u ponudi.</p></details>
+      <details name="faq"><summary>Kako se čuvaju moji materijali?</summary><p>Materijale obrađujemo povjerljivo i koristimo ih samo za dogovorenu podršku. Više piše u politici privatnosti.</p></details>
+      <details name="faq"><summary>Kako se poštuje akademski integritet?</summary><p>Podrška je usmjerena na savjetovanje, istraživanje, uređivanje i učenje. Student ostaje odgovoran za vlastito autorstvo i predaju rada, a ocjene se ne obećavaju.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="ask" id="upit">
+  <div class="wrap ask-grid">
+    <header class="head">
+      <h2>Svaki uspješan rad počinje prvim korakom.</h2>
+      <p>Pošaljite nam svoju temu. Razgovarajmo o vašim zahtjevima, rokovima i načinu saradnje.</p>
+      <p class="direct">Radije odmah poruka? Pišite nam na WhatsApp:<br><a data-wa href="https://wa.me/38763691616?text=Pozdrav%2C%20zanima%20me%20ponuda%20za%20akademski%20rad." target="_blank" rel="noopener">+387 63 691 616</a><br>ili na Instagramu:<br><a href="https://www.instagram.com/moje.slovo/" target="_blank" rel="noopener">@moje.slovo</a></p>
+    </header>
+    <div class="form-card">
+      <form id="form" novalidate data-default="">
+        <h3>Zatražite besplatnu ponudu</h3>
+        <p class="sub">Besplatan upit bez obaveze.</p>
+        <div class="fields">
+          <label class="wide">Ime i prezime (neobavezno)<input name="ime" autocomplete="name"><em></em></label>
+          <label>E-mail<input name="email" type="email" autocomplete="email"><em></em></label>
+          <label>Telefon<input name="telefon" type="tel" autocomplete="tel"><em></em></label>
+          <p class="hint wide">Dovoljan je jedan kontakt, e-mail ili telefon.</p>
+          <label class="wide">Vrsta usluge<select name="usluga" id="f-usluga"><option>Seminarski radovi</option><option>Maturski radovi</option><option>Diplomski i završni radovi</option><option>Magistarski i master radovi</option><option>Prijava teme i plan istraživanja</option><option>SPSS i statistička obrada</option><option>Korekcije prema komentarima mentora</option><option>Premium prezentacije</option><option>Lektura i redaktura</option><option>Literatura i citiranje</option><option>Metodološko savjetovanje</option><option>Priprema za odbranu</option><option>Ostalo</option></select></label>
+          <label class="wide">Tema rada<input name="tema" id="f-tema"><em></em></label>
+          <label class="check wide"><input type="checkbox" name="bez_teme" id="bez-teme"> Tema još nije definisana</label>
+          <label>Fakultet ili ustanova (neobavezno)<input name="fakultet"></label>
+          <label>Predviđeni obim (neobavezno)<input name="stranice" placeholder="npr. 35 do 40 stranica"></label>
+          <label>Rok predaje<input type="date" name="rok" id="f-rok"></label>
+          <label class="check"><input type="checkbox" name="bez_roka" id="bez-roka"> Rok još nije poznat</label>
+          <label class="wide">Dodatne upute<textarea name="info" rows="3" placeholder="Upute mentora, zahtjevi, dokle ste stigli"></textarea></label>
+          <label class="wide drop">Prilog (neobavezno)<input type="file" name="fajlovi" id="f-files" multiple accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"><span id="file-note">PDF, Word, JPG ili PNG, ukupno do 10 MB.</span><em></em></label>
+          <label class="check wide"><input type="checkbox" name="privatnost" required> <span>Slažem se s obradom podataka prema <button type="button" class="link" data-doc="privatnost">politici privatnosti</button>.</span><em></em></label>
+        </div>
+        <button class="btn gold full" type="submit" id="send">Pošaljite upit</button>
+        <p class="form-error" id="form-error" role="alert"></p>
+      </form>
+      <div class="done" id="done" hidden tabindex="-1"></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p class="slogan">Od prve ideje do posljednje stranice.</p>
+    <p class="potpis">Moje slovo, premium akademski studio</p>
+    <div class="foot-links">
+      <a data-wa href="https://wa.me/38763691616?text=Pozdrav%2C%20zanima%20me%20ponuda%20za%20akademski%20rad." target="_blank" rel="noopener">WhatsApp +387 63 691 616</a>
+      <a href="https://www.instagram.com/moje.slovo/" target="_blank" rel="noopener">Instagram @moje.slovo</a>
+      <a href="studentski-kutak.html">Studentski kutak</a>
+      <button type="button" class="link" data-doc="privatnost">Politika privatnosti</button>
+      <button type="button" class="link" data-doc="uslovi">Uslovi saradnje</button>
+    </div>
+    <p class="copy">© <span id="y"></span> Moje slovo</p>
+  </div>
+</footer>
+<div class="traka off" id="sticky">
+  <a class="btn line" data-wa href="https://wa.me/38763691616?text=Pozdrav%2C%20zanima%20me%20ponuda%20za%20akademski%20rad." target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn gold" href="#upit">Zatražite ponudu</a>
+</div>
+<dialog id="doc">
+  <div id="doc-body"></div>
+  <form method="dialog"><button class="btn dark">Zatvorite</button></form>
+</dialog>
+<script src="common.js"></script>
+<script src="home.js"></script>
+<script src="letters.js"></script>
+</body>
+</html>

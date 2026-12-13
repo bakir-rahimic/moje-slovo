@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studentski kutak: besplatni akademski alati | Moje slovo</title>
+<meta name="description" content="Besplatni alati za studente: vježba pronalaženja grešaka u radu, kalkulator rokova, generator referenci i probna odbrana s pitanjima komisije.">
+<link rel="canonical" href="https://bakir-rahimic.github.io/moje-slovo/studentski-kutak.html">
+<meta property="og:title" content="Studentski kutak: besplatni akademski alati | Moje slovo">
+<meta property="og:description" content="Besplatni alati za studente: vježba pronalaženja grešaka u radu, kalkulator rokova, generator referenci i probna odbrana s pitanjima komisije.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bs_BA">
+<meta property="og:url" content="https://bakir-rahimic.github.io/moje-slovo/studentski-kutak.html">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#101010">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101010'/%3E%3Cpath d='M5 9c4-2 8-1 11 2 3-3 7-4 11-2v14c-4-2-8-1-11 2-3-3-7-4-11-2zM16 11v14' fill='none' stroke='%23C9A55C' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="wow.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="knjiga" viewBox="0 0 48 32"><path d="M3 5c8-4 15-2 21 3 6-5 13-7 21-3v21c-8-3-15-1-21 4-6-5-13-7-21-4zM24 8v22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="top" id="top">
+  <a class="logo" href="index.html" aria-label="Moje slovo, početak">
+    <svg><use href="#knjiga"/></svg>
+    <span>Moje slovo<small>Akademska podrška</small></span>
+  </a>
+  <nav id="meni" aria-label="Glavni meni">
+    <a href="index.html#usluge">Usluge</a>
+    <a href="index.html#portfolio">Portfolio</a>
+    <a href="index.html#o-nama">O nama</a>
+    <a href="studentski-kutak.html">Studentski kutak</a>
+    <a href="#upit">Kontakt</a>
+  </nav>
+  <a class="btn gold top-cta" href="#upit">Zatražite ponudu</a>
+  <button class="burger" aria-label="Otvori meni" aria-expanded="false" aria-controls="meni"><i></i><i></i></button>
+  <div id="nit" aria-hidden="true"></div>
+</header>
+<main id="sadrzaj">
+
+<section class="sk-hero">
+  <div class="wrap">
+    <h1>Studentski kutak: besplatni akademski alati</h1>
+    <p class="lead">Za sve koji pišu rad. Bez prijave i bez obaveze.</p>
+    <ul class="sk-nav">
+      <li><a href="#igra">Pronađite pet grešaka</a></li>
+      <li><a href="#rok">Kalkulator rokova</a></li>
+      <li><a href="#citiranje">Generator referenci</a></li>
+      <li><a href="#odbrana">Probna odbrana</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="game" id="igra">
+  <div class="wrap game-grid">
+    <div class="game-side">
+      <h2>Budite mentor na pet minuta</h2>
+      <p>U ovom tekstu skriveno je pet grešaka zbog kojih se rad vraća. Dodirnite rečenicu za koju mislite da nije u redu.</p>
+      <div class="score" aria-live="polite">
+        <div class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i></div>
+        <p id="score-text">Pronađeno 0 od 5</p>
+      </div>
+      <div class="verdict" id="verdict" aria-live="polite">Krenite od prve rečenice. Mentor bi to isto uradio.</div>
+      <div class="actions">
+        <button class="btn line" type="button" id="reveal">Pokažite sve greške</button>
+        <a class="btn gold" href="#upit" data-usluga="Lektura i redaktura">Pošaljite rad na provjeru</a>
+      </div>
+    </div>
+    <article class="paper" id="paper">
+      <h3>3. Rezultati i diskusija</h3>
+      <p id="paper-text"></p>
+      <p class="paper-note">Ogledni tekst s izmišljenim podacima, napisan samo za ovu vježbu.</p>
+      <b class="folio">24</b>
+    </article>
+  </div>
+</section>
+
+<section class="plan" id="rok">
+  <div class="wrap">
+    <header class="head">
+      <h2>Kalkulator rokova</h2>
+      <p>Upišite datum predaje i dobijte orijentacioni raspored rada, od teme do pripreme za odbranu.</p>
+    </header>
+    <div class="deadline">
+      <label for="rok-plan">Moj rok predaje</label>
+      <input type="date" id="rok-plan">
+      <output id="days" aria-live="polite"></output>
+    </div>
+    <ol class="steps" id="steps">
+      <li><time></time><h3>Tema, ciljevi i plan</h3><p>Odaberite temu, definišite cilj i dogovorite strukturu s mentorom.</p></li>
+      <li><time></time><h3>Literatura i istraživanje</h3><p>Prikupite izvore, provedite istraživanje i prikupite podatke.</p></li>
+      <li><time></time><h3>Pisanje i obrada rezultata</h3><p>Napišite poglavlja, obradite podatke i povežite argumentaciju.</p></li>
+      <li><time></time><h3>Revizija i priprema odbrane</h3><p>Lektura, citiranje, oblikovanje i izlaganje.</p></li>
+    </ol>
+    <p class="fine">Datumi su orijentacioni prijedlog za samostalno planiranje. Rok vašeg fakulteta uvijek ima prednost.</p>
+  </div>
+</section>
+
+<section class="cite" id="citiranje">
+  <div class="wrap cite-grid">
+    <header class="head">
+      <h2>Složite referencu za svoju literaturu</h2>
+      <p>Besplatan mali alat za knjigu jednog autora. Upišite podatke, odaberite stil i kopirajte.</p>
+    </header>
+    <form class="cite-form" id="cite-form" onsubmit="return false">
+      <label>Ime autora<input name="ime" placeholder="Amra"></label>
+      <label>Prezime autora<input name="prezime" placeholder="Hodžić"></label>
+      <label class="wide">Naslov knjige<input name="naslov" placeholder="Uvod u metodologiju istraživanja"></label>
+      <label>Mjesto izdanja<input name="mjesto" placeholder="Sarajevo"></label>
+      <label>Izdavač<input name="izdavac" placeholder="Naučna knjiga"></label>
+      <label>Godina<input name="godina" inputmode="numeric" maxlength="4" placeholder="2021"></label>
+      <label>Stranica (za fusnotu)<input name="str" inputmode="numeric" placeholder="45"></label>
+    </form>
+    <div class="cite-out">
+      <div class="tabs" role="tablist" aria-label="Stil citiranja">
+        <button role="tab" aria-selected="true" data-stil="apa">APA 7</button>
+        <button role="tab" aria-selected="false" data-stil="harvard">Harvard</button>
+        <button role="tab" aria-selected="false" data-stil="vancouver">Vancouver</button>
+        <button role="tab" aria-selected="false" data-stil="fusnota">Fusnota</button>
+      </div>
+      <p class="ref" id="ref" aria-live="polite"></p>
+      <p class="intext" id="intext"></p>
+      <div class="actions">
+        <button type="button" class="btn dark" id="copy-ref">Kopirajte referencu</button>
+      </div>
+      <p class="fine">Fakulteti često imaju vlastite varijante stila, pa uvijek provjerite upute.</p>
+    </div>
+  </div>
+</section>
+
+<section class="odbrana" id="odbrana">
+  <div class="wrap odbrana-grid">
+    <div class="head">
+      <h2>Komisija ima pitanje za vas</h2>
+      <p>Izvucite pitanje, pokrenite sat i odgovorite naglas. Ako zapnete, otvorite savjet.</p>
+      <div class="actions">
+        <a class="btn gold" href="#upit" data-usluga="Priprema za odbranu">Pripremite odbranu s nama</a>
+      </div>
+    </div>
+    <div class="scena">
+      <div class="karta" id="karta">
+        <span class="br" id="broj-pitanja">Probna odbrana</span>
+        <p id="pitanje" aria-live="polite">Jeste li spremni sjesti pred komisiju?</p>
+        <p id="savjet" hidden></p>
+        <div class="karta-dno">
+          <div id="sat" hidden><b>60</b></div>
+          <button type="button" class="btn dark" id="izvuci">Izvucite prvo pitanje</button>
+          <button type="button" class="btn line" id="start" hidden>Pokrenite 60 sekundi</button>
+          <button type="button" class="link" id="pokazi-savjet" hidden>Savjet</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blog" id="blog">
+  <div class="wrap">
+    <header class="head">
+      <h2>Akademski blog uskoro</h2>
+      <p>Pripremamo kratke i konkretne tekstove o temama koje studente najčešće muče.</p>
+    </header>
+    <ul class="blog-teme">
+      <li>Kako napisati diplomski rad</li>
+      <li>Pet grešaka zbog kojih mentor vraća rad</li>
+      <li>APA 7 citiranje korak po korak</li>
+      <li>Metodologija magistarskog rada</li>
+      <li>Priprema prezentacije za odbranu</li>
+      <li>Planiranje vremena za završni rad</li>
+    </ul>
+  </div>
+</section>
+
+<section class="ask" id="upit">
+  <div class="wrap ask-grid">
+    <header class="head">
+      <h2>Svaki uspješan rad počinje prvim korakom.</h2>
+      <p>Pošaljite nam svoju temu. Razgovarajmo o vašim zahtjevima, rokovima i načinu saradnje.</p>
+      <p class="direct">Radije odmah poruka? Pišite nam na WhatsApp:<br><a data-wa href="https://wa.me/38763691616?text=Pozdrav%2C%20zanima%20me%20ponuda%20za%20akademski%20rad." target="_blank" rel="noopener">+387 63 691 616</a><br>ili na Instagramu:<br><a href="https://www.instagram.com/moje.slovo/" target="_blank" rel="noopener">@moje.slovo</a></p>
+    </header>
+    <div class="form-card">
+      <form id="form" novalidate data-default="">
+        <h3>Zatražite besplatnu ponudu</h3>
+        <p class="sub">Besplatan upit bez obaveze.</p>
+        <div class="fields">
+          <label class="wide">Ime i prezime (neobavezno)<input name="ime" autocomplete="name"><em></em></label>
+          <label>E-mail<input name="email" type="email" autocomplete="email"><em></em></label>
+          <label>Telefon<input name="telefon" type="tel" autocomplete="tel"><em></em></label>
+          <p class="hint wide">Dovoljan je jedan kontakt, e-mail ili telefon.</p>
+          <label class="wide">Vrsta usluge<select name="usluga" id="f-usluga"><option>Seminarski radovi</option><option>Maturski radovi</option><option>Diplomski i završni radovi</option><option>Magistarski i master radovi</option><option>Prijava teme i plan istraživanja</option><option>SPSS i statistička obrada</option><option>Korekcije prema komentarima mentora</option><option>Premium prezentacije</option><option>Lektura i redaktura</option><option>Literatura i citiranje</option><option>Metodološko savjetovanje</option><option>Priprema za odbranu</option><option>Ostalo</option></select></label>
+          <label class="wide">Tema rada<input name="tema" id="f-tema"><em></em></label>
+          <label class="check wide"><input type="checkbox" name="bez_teme" id="bez-teme"> Tema još nije definisana</label>
+          <label>Fakultet ili ustanova (neobavezno)<input name="fakultet"></label>
+          <label>Predviđeni obim (neobavezno)<input name="stranice" placeholder="npr. 35 do 40 stranica"></label>
+          <label>Rok predaje<input type="date" name="rok" id="f-rok"></label>
+          <label class="check"><input type="checkbox" name="bez_roka" id="bez-roka"> Rok još nije poznat</label>
+          <label class="wide">Dodatne upute<textarea name="info" rows="3" placeholder="Upute mentora, zahtjevi, dokle ste stigli"></textarea></label>
+          <label class="wide drop">Prilog (neobavezno)<input type="file" name="fajlovi" id="f-files" multiple accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"><span id="file-note">PDF, Word, JPG ili PNG, ukupno do 10 MB.</span><em></em></label>
+          <label class="check wide"><input type="checkbox" name="privatnost" required> <span>Slažem se s obradom podataka prema <button type="button" class="link" data-doc="privatnost">politici privatnosti</button>.</span><em></em></label>
+        </div>
+        <button class="btn gold full" type="submit" id="send">Pošaljite upit</button>
+        <p class="form-error" id="form-error" role="alert"></p>
+      </form>
+      <div class="done" id="done" hidden tabindex="-1"></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p class="slogan">Od prve ideje do posljednje stranice.</p>
+    <p class="potpis">Moje slovo, premium akademski studio</p>
+    <div class="foot-links">
+      <a data-wa href="https://wa.me/38763691616?text=Pozdrav%2C%20zanima%20me%20ponuda%20za%20akademski%20rad." target="_blank" rel="noopener">WhatsApp +387 63 691 616</a>
+      <a href="https://www.instagram.com/moje.slovo/" target="_blank" rel="noopener">Instagram @moje.slovo</a>
+      <a href="studentski-kutak.html">Studentski kutak</a>
+      <button type="button" class="link" data-doc="privatnost">Politika privatnosti</button>
+      <button type="button" class="link" data-doc="uslovi">Uslovi saradnje</button>
+    </div>
+    <p class="copy">© <span id="y"></span> Moje slovo</p>
+  </div>
+</footer>
+<div class="traka off" id="sticky">
+  <a class="btn line" data-wa href="https://wa.me/38763691616?text=Pozdrav%2C%20zanima%20me%20ponuda%20za%20akademski%20rad." target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn gold" href="#upit">Zatražite ponudu</a>
+</div>
+<dialog id="doc">
+  <div id="doc-body"></div>
+  <form method="dialog"><button class="btn dark">Zatvorite</button></form>
+</dialog>
+<script src="common.js"></script>
+<script src="kutak.js"></script>
+</body>
+</html>
